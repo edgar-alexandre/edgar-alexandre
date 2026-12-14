@@ -64,6 +64,7 @@ Gosto de transformar ideias em produtos reais — desde a arquitetura do backend
 
 - 💼 **LinkedIn:** [Edgar Alexandre](https://www.linkedin.com/in/edgar-alexandre-0aab0539b)
 - 🐙 **GitHub:** [@edgar-alexandre](https://github.com/edgar-alexandre)
+- 🌐 **Portfolio:** [Edgar Alexandre portfolio](https://edgar-alexandre.vercel.app/)
 
 ---
 
